@@ -1,0 +1,132 @@
+.layout {
+  display: flex;
+  height: 100%;
+}
+
+.tree {
+  width: 220px;
+  border-right: 0.5px solid var(--color-card-border);
+  display: flex;
+  flex-direction: column;
+}
+
+.treeHeader {
+  padding: 12px 16px;
+  border-bottom: 0.5px solid var(--color-card-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.treeTitle {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.addBtn {
+  border: none;
+  background: transparent;
+  color: var(--color-subtext);
+}
+
+.folderBtn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 16px;
+  border: none;
+  border-left: 2px solid transparent;
+  background: transparent;
+  font-size: 12px;
+  width: 100%;
+  text-align: left;
+}
+
+.folderBtn:hover {
+  background: var(--color-card-bg);
+}
+
+.folderBtnActive {
+  background: var(--color-card-bg);
+  border-left-color: var(--color-text);
+}
+
+.folderName {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-subtext);
+}
+
+.folderNameActive {
+  color: var(--color-text);
+}
+
+.folderCount {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 99px;
+  background: var(--color-badge-bg);
+  color: var(--color-badge-text);
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.contentTitle {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+.contentSub {
+  font-size: 12px;
+  color: var(--color-subtext);
+  margin-bottom: 20px;
+}
+
+.suggestionRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-top: 0.5px solid var(--color-row-border);
+}
+
+.suggestionName {
+  font-size: 12px;
+  color: var(--color-text);
+  font-weight: 500;
+}
+.suggestionReason {
+  font-size: 11px;
+  color: var(--color-subtext);
+  margin-top: 2px;
+}
+
+.suggestionBtns {
+  display: flex;
+  gap: 8px;
+}
+
+.acceptBtn {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 0.5px solid var(--color-card-border);
+  background: transparent;
+  color: var(--color-text);
+}
+
+.rejectBtn {
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: var(--color-muted);
+}

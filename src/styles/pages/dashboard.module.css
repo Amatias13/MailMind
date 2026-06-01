@@ -1,0 +1,52 @@
+.page {
+  padding: 24px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.statValue {
+  font-size: 22px;
+  font-weight: 500;
+}
+.statLabel {
+  font-size: 11px;
+  color: var(--color-subtext);
+  margin-top: 4px;
+}
+.danger {
+  color: var(--color-danger);
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.barWrap {
+  margin-bottom: 10px;
+}
+.barHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--color-subtext);
+  margin-bottom: 4px;
+}
+.barBg {
+  height: 4px;
+  border-radius: 99px;
+  background: var(--color-card-border);
+}
+.barFill {
+  height: 4px;
+  border-radius: 99px;
+  background: var(--color-text);
+  opacity: 0.6;
+}

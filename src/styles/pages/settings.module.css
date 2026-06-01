@@ -1,0 +1,117 @@
+.layout {
+  display: flex;
+  height: 100%;
+}
+
+.tabs {
+  width: 180px;
+  border-right: 0.5px solid var(--color-card-border);
+  padding: 12px 8px;
+  flex-shrink: 0;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+  color: var(--color-muted);
+  font-size: 12px;
+  text-align: left;
+  font-weight: 400;
+}
+
+.tab:hover {
+  color: var(--color-text);
+}
+
+.tabActive {
+  background: var(--color-card-bg);
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.settingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-top: 0.5px solid var(--color-row-border);
+}
+
+.settingLabel {
+  font-size: 13px;
+  color: var(--color-text);
+}
+.settingSub {
+  font-size: 11px;
+  color: var(--color-muted);
+  margin-top: 2px;
+}
+
+.connectedBadge {
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: var(--color-green-bg);
+  color: var(--color-green);
+}
+
+.addBtn {
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 0.5px solid var(--color-card-border);
+  background: transparent;
+  color: var(--color-text);
+}
+
+.connectBtn {
+  font-size: 11px;
+  padding: 5px 14px;
+  border-radius: 6px;
+  border: 0.5px solid var(--color-card-border);
+  background: var(--color-btn-bg);
+  color: var(--color-btn-text);
+}
+
+.connectBtn:disabled {
+  opacity: 0.6;
+}
+
+.error {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--color-danger);
+  padding: 8px 12px;
+  border-radius: 7px;
+  background: var(--color-danger-bg);
+}
+
+.select {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 0.5px solid var(--color-card-border);
+  background: var(--color-input-bg);
+  color: var(--color-text);
+}
+
+.deleteBtn {
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 0.5px solid rgba(239, 68, 68, 0.3);
+  background: transparent;
+  color: var(--color-danger);
+}

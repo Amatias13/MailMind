@@ -1,0 +1,13 @@
+.title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.icon {
+  color: var(--color-subtext);
+}

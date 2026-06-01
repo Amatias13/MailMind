@@ -1,0 +1,79 @@
+.page {
+  padding: 24px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.statValue {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+.statLabel {
+  font-size: 11px;
+  color: var(--color-subtext);
+  margin-top: 3px;
+}
+.statSub {
+  font-size: 10px;
+  color: var(--color-muted);
+  margin-top: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 120px;
+}
+
+.barCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.barBlock {
+  width: 100%;
+  background: var(--color-text);
+  opacity: 0.7;
+  border-radius: 4px;
+  min-height: 4px;
+}
+.barDay {
+  font-size: 10px;
+  color: var(--color-muted);
+}
+
+.catRow {
+  margin-bottom: 10px;
+}
+.catHeader {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--color-subtext);
+  margin-bottom: 3px;
+}
+.catBg {
+  height: 4px;
+  border-radius: 99px;
+  background: var(--color-card-border);
+}
+.catFill {
+  height: 4px;
+  border-radius: 99px;
+}
